@@ -2623,7 +2623,7 @@ a {
 
 .business-flow-card p,
 .business-usecase-card p,
-.business-integration-grid > div > p,
+.business-integration-grid > div:where(:not(.business-capability-panel)) > p,
 .business-demo-box p {
   color: var(--gray-legal);
 }
@@ -2669,6 +2669,10 @@ a {
   margin-bottom: 12px;
   font-size: 1.1rem;
   font-weight: 700;
+}
+
+.business-integration-grid .cta-group {
+  margin: 20px 0 0;
 }
 
 .business-capability-panel {

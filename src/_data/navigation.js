@@ -115,6 +115,10 @@ export default {
       urls: { en: "/business/", fr: "/fr/business/" },
       labels: { en: "SafeMeet Business", fr: "SafeMeet Business" },
     },
+    developerDocs: {
+      urls: { en: "https://docs.halfy.app/", fr: "https://docs.halfy.app/fr/" },
+      labels: { en: "Developer documentation", fr: "Documentation développeur" },
+    },
     businessContact: {
       urls: {
         en: "mailto:contactus.kerit@gmail.com?subject=SafeMeet%20Business%20-%20Partnership%20inquiry",
